@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Quiz-WebMVCEFcore_12130224", "Quiz-WebMVCEFcore_12130224\Quiz-WebMVCEFcore_12130224.csproj", "{454E7E8E-6289-490A-8BA6-1973F211050D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{454E7E8E-6289-490A-8BA6-1973F211050D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{454E7E8E-6289-490A-8BA6-1973F211050D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{454E7E8E-6289-490A-8BA6-1973F211050D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{454E7E8E-6289-490A-8BA6-1973F211050D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {59E88864-3CAB-485C-82CE-C719C06AF65C}
+	EndGlobalSection
+EndGlobal

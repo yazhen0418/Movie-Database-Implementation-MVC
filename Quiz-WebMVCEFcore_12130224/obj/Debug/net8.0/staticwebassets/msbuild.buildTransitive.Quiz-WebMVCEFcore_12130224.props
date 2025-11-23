@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Quiz-WebMVCEFcore_12130224.props" />
+</Project>
